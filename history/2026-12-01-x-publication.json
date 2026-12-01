@@ -1,0 +1,102 @@
+{
+  "briefing_date": "2026-12-01",
+  "account": "@LifanBuilds",
+  "status": "published",
+  "published_at_utc": "2026-12-01T14:31:37Z",
+  "opening_post_url": "https://x.com/LifanBuilds/status/2127772612709482520",
+  "verified_post_count": 11,
+  "error": null,
+  "method": "explicit inline reply chain",
+  "profile_posts_before": 622,
+  "profile_posts_after": 633,
+  "posts": [
+    {
+      "index": 0,
+      "url": "https://x.com/LifanBuilds/status/2127772612709482520",
+      "parent_url": null,
+      "exact_text": "AI Builder Brief — Dec 1, 2026. Lattice cryptanalysis, frontier pauses & agent harnesses lead today: @AnthropicAI's Lean 4 proofs + 6-week delay, Cursor's @build rewrite, @MistralAI Clipstral, & @Hetzner_Online's EU API. 🧵 https://clifan.com/journal/ai-builder-brief/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 1,
+      "url": "https://x.com/LifanBuilds/status/2127772766749561167",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772612709482520",
+      "exact_text": "1/ @AnthropicAI released 4 Lean 4–verified lattice papers (132 theorems) with a quasi-polynomial quantum attack on some Module-LWE variants. CIRG & @Cloudflare confirm ML-KEM & ML-DSA stay unaffected (>2^1000 ops, billions of qubits). https://cirg.org/statements/1/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 2,
+      "url": "https://x.com/LifanBuilds/status/2127772833447391382",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772766749561167",
+      "exact_text": "2/ Cursor is now Grok @build: SpaceXSI rewrote the Agents Window off VS Code onto worker threads (3x responsiveness, lower RAM), plus TUI /import-claude & /resume-codex. @Cursor tags move to @Build Dec 7; open beta rolling out. https://grok.com/news/cursor-is-now-grok-build",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 3,
+      "url": "https://x.com/LifanBuilds/status/2127772859955306544",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772833447391382",
+      "exact_text": "3/ @MistralAI open-weighted Clipstral (1.24B, Apache-2.0): native-res images, 16-frame video & multilingual text in 1,024-dim space. Tops <=4B open encoders on image (80.2% R@1) & video (64.0%) retrieval across 37 evals; 8B still leads. https://mistral.ai/news/mistral-multimodal-embed/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 4,
+      "url": "https://x.com/LifanBuilds/status/2127772867811320057",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772859955306544",
+      "exact_text": "4/ Dario Amodei disclosed @AnthropicAI delayed next model pretraining >=6 weeks (Nov->Jan) and paused general frontier releases for safety work; @OpenAI revealed a Sept pause and proposed perplexity & monitorability thresholds. https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 5,
+      "url": "https://x.com/LifanBuilds/status/2127772874048180471",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772867811320057",
+      "exact_text": "5/ @Hetzner_Online launched an EU-hosted Inference API (GDPR/ISO 27001, zero retention, OpenAI + Anthropic /v1/messages): GLM 5.3 Flash (320B, 1M) at €0.10/€0.40 per 1M, GLM 5.3, Kolibri 1 & BGE M3. 4 models, excl. VAT, no TTFT SLA. https://www.hetzner.com/ai/inference-api/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 6,
+      "url": "https://x.com/LifanBuilds/status/2127772881732108296",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772874048180471",
+      "exact_text": "6/ QuixiAI/nvdriver is a clean-room no_std Rust Linux kernel driver for NVIDIA GPUs unlocking PCIe P2P, CMP compute, non-root profiling & V100 HBM2 1107 MHz (+26.8% STREAM Triad to 1,041.72 GB/s). Physically validated on V100-SXM2 only. https://github.com/QuixiAI/nvdriver",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 7,
+      "url": "https://x.com/LifanBuilds/status/2127772895753678961",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772881732108296",
+      "exact_text": "7/ Weights-as-Code (wtable-lm): Gemini 4 Neon wrote a compiler turning 31.8B tokens into 7.96 GiB frozen sparse tables (>97% of bytes), cutting 103M-param PPL 11% (46.4 vs 52.1); separate edit layer hits 99.9% on 10K edits at 12 ms/fact. https://weights-as-code.pages.dev/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 8,
+      "url": "https://x.com/LifanBuilds/status/2127772916213571801",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772895753678961",
+      "exact_text": "8/ At AI Engineer (159K+ views), UC Berkeley's Frank Coyle showed wiring ontology guardrails around probabilistic LLMs via pre/post-tool Claude Code hooks, knowledge graphs & Pydantic, SHACL & SPARQL validation. From talk notes. https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 9,
+      "url": "https://x.com/LifanBuilds/status/2127772930725888087",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772916213571801",
+      "exact_text": "9/ Maarten Grootendorst published a 30+-visual source-code teardown of agent harnesses wrapping identical LLM weights: TinyAgent v0.1.1, pi v1.2.0 (steering), OpenCode v2.0.29 (shared server), Hermes (skill memory) & OpenClaw (30+ channels). https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 10,
+      "url": "https://x.com/LifanBuilds/status/2127772976535965881",
+      "parent_url": "https://x.com/LifanBuilds/status/2127772930725888087",
+      "exact_text": "10/ At AI Engineer (68K+ views), Scott Tolinski (@syntaxfm) paired personal AI coding stress with a 4,000+-response dev survey—examining variable rewards, parallel-agent decision fatigue, phone agents & screen-time boundaries. https://www.youtube.com/watch?v=6zJIyE-Wy_8",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    }
+  ]
+}
