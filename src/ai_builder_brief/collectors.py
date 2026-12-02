@@ -1304,8 +1304,8 @@ def _fetch_youtube_oembed(canonical_url: str, *, timeout: int = 8) -> dict[str, 
                 "title": str(payload.get("title") or "").strip(),
                 "channel": str(payload.get("author_name") or "").strip(),
             }
-    except Exception:
-        pass
+    except (OSError, ValueError, RuntimeError) as error:
+        log.debug("YouTube oEmbed fallback failed for %s: %s", canonical_url, error)
     return {}
 
 
