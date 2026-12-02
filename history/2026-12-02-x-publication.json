@@ -1,0 +1,102 @@
+{
+  "briefing_date": "2026-12-02",
+  "account": "@LifanBuilds",
+  "status": "published",
+  "published_at_utc": "2026-12-02T19:31:09Z",
+  "opening_post_url": "https://x.com/LifanBuilds/status/2128209058121568479",
+  "verified_post_count": 11,
+  "error": null,
+  "method": "explicit inline reply chain",
+  "profile_posts_before": 633,
+  "profile_posts_after": 644,
+  "posts": [
+    {
+      "index": 0,
+      "url": "https://x.com/LifanBuilds/status/2128209058121568479",
+      "parent_url": null,
+      "exact_text": "AI Builder Brief — Dec 2, 2026. Open weights, inference economics & agent reliability lead today: Amazon's 1.1T Ergo, @GoogleDeepMind CellGemma, @astral_sh ty 1.0, @MistralAI watermarking, & Requesty's 5-min cache audit. 🧵 https://clifan.com/journal/ai-builder-brief/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 1,
+      "url": "https://x.com/LifanBuilds/status/2128209179500568610",
+      "parent_url": "https://x.com/LifanBuilds/status/2128209058121568479",
+      "exact_text": "1/ Amazon open-weighted Ergo (1.1T / 55B active MoE, 1M context) for coding agents: 74.2% DeepSWE, 31.5% FrontierSWE v2, day-one vLLM/SGLang, $1/$0.03/$3 per 1M on Bedrock (>400 tok/s). Custom license requires deal for >$20M MaaS. https://www.aboutamazon.com/amazon-ergo",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 2,
+      "url": "https://x.com/LifanBuilds/status/2128209833744826859",
+      "parent_url": "https://x.com/LifanBuilds/status/2128209179500568610",
+      "exact_text": "2/ @GoogleDeepMind open-sourced Apache-2.0 CellGemma (4.5B effective on Gemma 4 E4B, 20K gene tokens) to predict single-cell drug & CRISPR responses. Beats mean-shift across 32 splits; single-GPU virtual screens, per-dataset MLP decoders. https://huggingface.co/google/cellgemma-e4b",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 3,
+      "url": "https://x.com/LifanBuilds/status/2128209895757590710",
+      "parent_url": "https://x.com/LifanBuilds/status/2128209833744826859",
+      "exact_text": "3/ Requesty audited 30 days of coding-agent traffic: Claude's 5-min cache TTL lost 15.2% of bills to 5–30 min pauses vs GPT's 0.8% (34x gap at matching $2/$10 pricing). Replays: max_tokens: 0 pings save ~8–9% net; turn-1 1h costs more. https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 4,
+      "url": "https://x.com/LifanBuilds/status/2128209997683441851",
+      "parent_url": "https://x.com/LifanBuilds/status/2128209895757590710",
+      "exact_text": "4/ @astral_sh shipped ty 1.0, its Rust Python type checker & LSP: default across millions of lines at @OpenAI (24x speedup, -73% peak RAM), leads 16/18 CLI repos, 14 FP / 13 FN on conformance, plus --update-baseline. https://astral.sh/blog/ty-1.0",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 5,
+      "url": "https://x.com/LifanBuilds/status/2128210284393435561",
+      "parent_url": "https://x.com/LifanBuilds/status/2128209997683441851",
+      "exact_text": "5/ KonvoAI (weli.dev, ~$1,300/day spend) had claude-opus-5-5 suspended mid–Black Friday peak a week after an eval-suite distillation flag & silent appeal. Cross-family @OpenAI GPT failover prevented downtime. Single-customer report. https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 6,
+      "url": "https://x.com/LifanBuilds/status/2128210309114716526",
+      "parent_url": "https://x.com/LifanBuilds/status/2128210284393435561",
+      "exact_text": "6/ @MistralAI rolled out Keyrings & TextOrca watermarking + C2PA metadata + mistral.ai/verify (on in Vibe, opt-in in API/Studio). Distortion-free Gumbel-max under speculative decoding hits 91–95% detection at 0.1% FPR target. https://mistral.ai/news/keyrings-textorca-watermark/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 7,
+      "url": "https://x.com/LifanBuilds/status/2128210327187886404",
+      "parent_url": "https://x.com/LifanBuilds/status/2128210309114716526",
+      "exact_text": "7/ @nvidia & @awscloud brought Vera Rubin (EC2 P7 UltraServers & NVL72) to GA—initial benchmarks show 10x Ergo perf vs GB300—plus Dynamo on SageMaker HyperPod, cuVS in OpenSearch & Cedar-in-OpenShell policy work in progress. https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 8,
+      "url": "https://x.com/LifanBuilds/status/2128210333940748311",
+      "parent_url": "https://x.com/LifanBuilds/status/2128210327187886404",
+      "exact_text": "8/ @GoogleDeepMind added Dataset Curator & Citation Checker to Google Antigravity: 0.65 F1 ($1.05/paper) with Gemini 4 Carbon across 1,036 papers, verbatim source coordinates & 95.1% claim-verification precision. Excludes harness fees. https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 9,
+      "url": "https://x.com/LifanBuilds/status/2128210353691730167",
+      "parent_url": "https://x.com/LifanBuilds/status/2128210333940748311",
+      "exact_text": "9/ At AI Engineer (31K+ views), @fivetran's George Fraser argued an \"MCP web\" over messy SaaS fails for analytics—centralize context in warehouse dbt models & open-source AGENTS.ROOT SQL schemas + vector search. From talk notes/docs. https://www.youtube.com/watch?v=sMkeP2FQWbc",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 10,
+      "url": "https://x.com/LifanBuilds/status/2128210362332025001",
+      "parent_url": "https://x.com/LifanBuilds/status/2128210353691730167",
+      "exact_text": "10/ EnterpriseSim (arXiv:2612.01881) tested 3,619 agent episodes on live PostgreSQL contention: 0/7 models passed a concurrent security-patch race unguarded; a <10 ms pre-commit gate blocked single-agent unsafe writes (0% false blocks). https://arxiv.org/abs/2612.01881",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    }
+  ]
+}
