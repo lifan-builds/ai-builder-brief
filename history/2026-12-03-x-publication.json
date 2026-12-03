@@ -1,0 +1,102 @@
+{
+  "briefing_date": "2026-12-03",
+  "account": "@LifanBuilds",
+  "status": "published",
+  "published_at_utc": "2026-12-03T20:16:59Z",
+  "opening_post_url": "https://x.com/LifanBuilds/status/2128572963998048349",
+  "verified_post_count": 11,
+  "error": null,
+  "method": "explicit inline reply chain",
+  "profile_posts_before": 644,
+  "profile_posts_after": 655,
+  "posts": [
+    {
+      "index": 0,
+      "url": "https://x.com/LifanBuilds/status/2128572963998048349",
+      "parent_url": null,
+      "exact_text": "AI Builder Brief — Dec 3, 2026. Eight cloud & AI labs back an urgent post-quantum push as @Cloudflare moves its deadline to 2027, while MiniMax-M4, @allen_ai Molmo 3, @GoogleAI Gemini 4 Live, & UT Austin's eBPF-style agent harness ship. 🧵 https://clifan.com/journal/ai-builder-brief/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 1,
+      "url": "https://x.com/LifanBuilds/status/2128583913094418702",
+      "parent_url": "https://x.com/LifanBuilds/status/2128572963998048349",
+      "exact_text": "1/ Eight clouds & AI labs (Amazon, @AnthropicAI, Apple, @Cloudflare, Google, Microsoft, @OpenAI, Oracle) backed faster NIST PQC migration. Cloudflare moved its full PQ target to 2027 (free MTCs planned early 2027), and WireGuard began investigating v2. https://blog.cloudflare.com/project-quantum-leap/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 2,
+      "url": "https://x.com/LifanBuilds/status/2128583931423514624",
+      "parent_url": "https://x.com/LifanBuilds/status/2128583913094418702",
+      "exact_text": "2/ MiniMax published MiniMax-M4: 2.74T-total (66B active) multimodal MoE, 1M context, MSA2 + MFlashKV direct SSD KV offload & MOPD RL consolidation. Reports faster Ascend 950DT serving than smaller peers on GB300; weights coming soon. https://github.com/MiniMax-AI/MiniMax-M4",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 3,
+      "url": "https://x.com/LifanBuilds/status/2128583954068598884",
+      "parent_url": "https://x.com/LifanBuilds/status/2128583931423514624",
+      "exact_text": "3/ @allen_ai released Apache-2.0 Molmo 3 (4B & 8B) + 11 spatial datasets + vLLM support for native pointing, masks, metric depth & normals. Beats Gemini 4 Argon & GPT-6 Astra on point-depth/normal; 4B VLA hits 28.7% RoboTwin 2.0 Hard. https://huggingface.co/blog/allenai/molmo3",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 4,
+      "url": "https://x.com/LifanBuilds/status/2128583974222213445",
+      "parent_url": "https://x.com/LifanBuilds/status/2128583954068598884",
+      "exact_text": "4/ Google launched Gemini 4 Live (0.39s time-to-first-audio, >3x faster than 3.8 Live; 79.6% Tau Voice v2 at high thinking; 2,000+ voices; preview proactive video) and Gemini 4 Live Translate (<2s start across 70+ languages) in AI Studio & Live API. https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 5,
+      "url": "https://x.com/LifanBuilds/status/2128583995265060874",
+      "parent_url": "https://x.com/LifanBuilds/status/2128583974222213445",
+      "exact_text": "5/ UT Austin's ext brings an eBPF + Z3 SMT verifier model to self-improving harnesses (Claude Code compatible): 0 rule violations across 550+ runs, Opus solves 14->22/27 on 9 coding tasks at parity cost, & SWE-Marathon +12 pp at 0.85x cost. https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 6,
+      "url": "https://x.com/LifanBuilds/status/2128584234516496871",
+      "parent_url": "https://x.com/LifanBuilds/status/2128583995265060874",
+      "exact_text": "6/ @awscloud & @AnthropicAI brought Claude on-premises for the first time via AWS AI Factories (Trainium/GPU + Nitro v7 Zero Operator Access) and launched Claude Managed Agents for Amazon Bedrock in preview, with anthropic-sdk-python v2.16.0 support. https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 7,
+      "url": "https://x.com/LifanBuilds/status/2128584245010731419",
+      "parent_url": "https://x.com/LifanBuilds/status/2128584234516496871",
+      "exact_text": "7/ @perplexity_ai blocked a two-week Cairn autonomous AI attack hunting Amazon Bedrock keys: >40 accounts, ~290 proxies, ~48K reqs in 13 min, 3,681 failed S3 lookups & DNS-rebinding SSRF. Connection-time checks held; exposed C2 pointed to 2 other firms. https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 8,
+      "url": "https://x.com/LifanBuilds/status/2128584255748128872",
+      "parent_url": "https://x.com/LifanBuilds/status/2128584245010731419",
+      "exact_text": "8/ At AI Engineer (29K+ views), @kentcdodds walked through running the 1.5M-LOC Kody codebase with agents: primitives map, ADRs, short AGENTS.md, PR contracts + deterministic Ship PR loop, risk-based merges, friction logs & feature-flagged recovery. https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 9,
+      "url": "https://x.com/LifanBuilds/status/2128584272403726837",
+      "parent_url": "https://x.com/LifanBuilds/status/2128584255748128872",
+      "exact_text": "9/ IBM Research lifted GPT-OSS-120B on VAKRA to 67.9% Tool Selection (+17.5 pp vs ReAct) & 52.8% multihop (+24.9 pp) via 3 CUGA settings.toml knobs (function_calling + one_tool_per_step, embedding shortlister top_k=128, final-answer pipeline). https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 10,
+      "url": "https://x.com/LifanBuilds/status/2128584294717366359",
+      "parent_url": "https://x.com/LifanBuilds/status/2128584272403726837",
+      "exact_text": "10/ GameSWE (arXiv:2611.39516) tests coding-agent mods in 12 live game runtimes (150 tasks, 5 langs, zero mocks). Best of 7 models solves 69.0%; 70.0% of unresolved runs submit as done & >=31.0% report passing self-checks yet fail at host boundaries. https://arxiv.org/abs/2611.39516",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    }
+  ]
+}
