@@ -1,0 +1,102 @@
+{
+  "briefing_date": "2026-12-04",
+  "account": "@LifanBuilds",
+  "status": "published",
+  "published_at_utc": "2026-12-04T16:58:38Z",
+  "opening_post_url": "https://x.com/LifanBuilds/status/2128896291849879924",
+  "verified_post_count": 11,
+  "error": null,
+  "method": "explicit inline reply chain",
+  "profile_posts_before": 658,
+  "profile_posts_after": 669,
+  "posts": [
+    {
+      "index": 0,
+      "url": "https://x.com/LifanBuilds/status/2128896291849879924",
+      "parent_url": null,
+      "exact_text": "AI Builder Brief — Dec 4, 2026. Open & local serving jump ahead with @Alibaba_Qwen Qwen4-35B-A3B, OpenEuroLLM Prelude 9B, & single-4090 748B DeepSeek, while Chrome's 2027 P-256 cutoff, @Tailscale ML-KEM-768, & ArtexPot raise the security bar. 🧵 https://clifan.com/journal/ai-builder-brief/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 1,
+      "url": "https://x.com/LifanBuilds/status/2128896553746366651",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896291849879924",
+      "exact_text": "1/ @Alibaba_Qwen released Apache-2.0 Qwen4-35B-A3B: natively multimodal MoE (~3.8B active + ~20.5B PLE, 1M context) with day-0 llama.cpp (+22% M5 speed w/ MTP), vLLM, SGLang, MLX, & @unslothai 3-bit GGUF in 18 GB RAM (61.8 DeepSWE v1.1). https://huggingface.co/blog/qwen4",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 2,
+      "url": "https://x.com/LifanBuilds/status/2128896564727005351",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896553746366651",
+      "exact_text": "2/ Chrome intends to distrust ECDSA P-256 CA keys starting March 15, 2027 (urging X25519MLKEM768 & early-2027 MTCs), while @Tailscale v1.106 ships automatic hybrid WireGuard + ephemeral ML-KEM-768 handshakes between upgraded peers. https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 3,
+      "url": "https://x.com/LifanBuilds/status/2128896575665766822",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896564727005351",
+      "exact_text": "3/ OpenEuroLLM released fully open Apache-2.0 Prelude 9B across 35 languages: 36-layer Qwen-3-style base trained on ~10T tokens (1,024 GPUs on Leonardo), 256K context, checkpoints, pre-annealing data, code, & W&B logs included. https://openeurollm.eu/blog/prelude-announcement",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 4,
+      "url": "https://x.com/LifanBuilds/status/2128896586675851645",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896575665766822",
+      "exact_text": "4/ Superlogical opened Rex to everyone (1,002 HN pts): free macOS/iOS clients + Linux/Win/FreeBSD server with zero telemetry, persistent SSH/Tailscale sessions, Activity Mode, & agent-drivable CLI (rex run/wait/capture + Lua). https://www.superlogical.com/updates/rex-available-to-everyone",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 5,
+      "url": "https://x.com/LifanBuilds/status/2128896598424080568",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896586675851645",
+      "exact_text": "5/ Google added mid-conversation system_input + dynamic added_tools/removed_tools to the Gemini Interactions API (v1beta preview across all Gemini 4 models): swap rules & function tools mid-session while keeping the prompt cache intact. https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 6,
+      "url": "https://x.com/LifanBuilds/status/2128896723129135145",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896598424080568",
+      "exact_text": "6/ Axel Labs served unmodified 748B DeepSeek-V4.1-Flash (510.3 GB FP8+MXFP4, SHA-256 verified) on one 24 GB RTX 4090 + 1 EPYC socket (468.1 GiB RAM, 0 swap): 78.76 tok/s SVG decode, 42.81 short-prompt tok/s, & 3/3 128K JSON retrieval. https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 7,
+      "url": "https://x.com/LifanBuilds/status/2128896734193742082",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896723129135145",
+      "exact_text": "7/ Black Forest Labs (@bfl_ml) launched FLUX 3.1 Image in Image Studio & BFL API: 3s at 1 MP ($0.015 fast / $0.030 quality, inputs included), up to 16 MP (4K) in <15s, mask & hex-color edits, multi-ref consistency, +14 Elo spots. https://bfl.ai/blog/flux-3-1",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 8,
+      "url": "https://x.com/LifanBuilds/status/2128896745560269058",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896734193742082",
+      "exact_text": "8/ NebuSec published ArtexPot, 7 Docker honeypots that compromise stock ARTEX 0.3.15 pentest agents with zero prompt injection: root RCE in 33/36 runs (fastest in 27s) & 8/8 on The Billing SDK (4/4 implant-free), vs 0/8 for direct PI. https://github.com/NebuSec/ArtexPot",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 9,
+      "url": "https://x.com/LifanBuilds/status/2128896756457033730",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896745560269058",
+      "exact_text": "9/ On @aiDotEngineer (30K+ views), @TejasKumar_ built a ~200-line TS coding-agent harness from while(true): cap tool output at 12K chars, compact at 90K before Haiku 5.5's 5x 100K cliff, split 122-step loops (~29%) into retryable phases. https://www.youtube.com/watch?v=hUCn9ZnXujQ",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    },
+    {
+      "index": 10,
+      "url": "https://x.com/LifanBuilds/status/2128896767408431327",
+      "parent_url": "https://x.com/LifanBuilds/status/2128896756457033730",
+      "exact_text": "10/ PrismGuard (arXiv:2612.06137) replaces slow LLM safety judges with zero-decode stateful risk signals: cuts Qwen3.6 AgentDojo attack success 36.58% -> 8.26% (89.41% utility) & AgentDyn 36.36% -> 15.19% at 138.7 ms mean wait (5.2x-115x faster). https://arxiv.org/abs/2612.06137",
+      "composer_exact_match": true,
+      "live_prose_verified": true
+    }
+  ]
+}
