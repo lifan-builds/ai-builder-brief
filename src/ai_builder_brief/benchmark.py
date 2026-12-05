@@ -634,7 +634,6 @@ def evaluate_brief_markdown(
             prior_keys.update(p_keys)
             prior_top_indexed.append((p_head, p_body, p_keys))
 
-    # 1. Must-catch builder recall (excluding events already covered in prior 14d Top 10)
     in_window = [
         gt for gt in ground_truth
         if win_start <= gt.published_dt <= win_end
@@ -669,8 +668,6 @@ def evaluate_brief_markdown(
     recall_score = (100.0 * earned_weight / total_weight) if total_weight > 0 else 100.0
     timeliness_score = (100.0 * timely_hits / matched_count) if matched_count > 0 else (100.0 if not must_catch else 0.0)
 
-    # 2. Signal-to-noise & deduplication
-
     snr_score = 100.0
     fluff_items: list[str] = []
     duplicate_items: list[str] = []
@@ -681,14 +678,12 @@ def evaluate_brief_markdown(
 
     for rank_idx, (headline, body, urls) in enumerate(top_entries, start=1):
         item_keys = extract_artifact_keys(urls, body)
-        # Fluff check
         is_fluff_headline = bool(PR_FLUFF_HEADLINE_RE.search(headline))
         is_vapourware = bool(VAPOURWARE_BODY_RE.search(body)) and not bool(TECHNICAL_ARTIFACT_OVERRIDE_RE.search(body))
         if (is_fluff_headline and not TECHNICAL_ARTIFACT_OVERRIDE_RE.search(" ".join(urls))) or is_vapourware:
             fluff_items.append(f"#{rank_idx} {headline}")
             snr_score -= 10.0
 
-        # Intra-brief & cross-day duplicate checks
         if item_keys and (item_keys & seen_intra_keys):
             duplicate_items.append(f"intra:#{rank_idx} {headline}")
             snr_score -= 12.0
@@ -699,7 +694,6 @@ def evaluate_brief_markdown(
                 snr_score -= 8.0
         seen_intra_keys.update(item_keys)
 
-        # Weak discovery/aggregator link check
         canon_urls = [canonicalize_url(u) for u in urls if canonicalize_url(u)]
         if not canon_urls or all(WEAK_DISCOVERY_URL_RE.match(cu) for cu in canon_urls):
             weak_source_items.append(f"#{rank_idx} {headline}")
@@ -732,16 +726,13 @@ def evaluate_brief_markdown(
     snr_score = max(0.0, min(100.0, snr_score))
     dominant_org, dominant_org_count = org_counts.most_common(1)[0] if org_counts else ("none", 0)
 
-    # 3. Editorial specificity & anti-slop quality
     item_spec_scores: list[float] = []
     slop_flags: list[str] = []
 
     for rank_idx, (headline, body, urls) in enumerate(top_entries, start=1):
         sub = 0.0
-        # (a) Quantitative metric / concrete version / benchmark delta (25)
         if QUANT_METRIC_RE.search(body):
             sub += 25.0
-        # (b) Concrete primary/technical artifact URL + non-thin body (25)
         canon_urls = [canonicalize_url(u) for u in urls if canonicalize_url(u)]
         has_deep_link = any(not WEAK_DISCOVERY_URL_RE.match(cu) and "/" in cu for cu in canon_urls)
         word_len = len(body.split())
@@ -749,14 +740,12 @@ def evaluate_brief_markdown(
             sub += 25.0
         elif has_deep_link:
             sub += 12.5
-        # (c) Actionable builder takeaway + explicit caveat/scope (25)
         has_action = bool(ACTION_TAKEAWAY_RE.search(body))
         has_caveat = bool(CAVEAT_MARKER_RE.search(body))
         if has_action and has_caveat:
             sub += 25.0
         elif has_action or has_caveat:
             sub += 12.5
-        # (d) Clean anti-slop prose & crisp headline (25)
         h_words = len(headline.split())
         has_cliche = bool(SLOP_CLICHE_RE.search(body))
         if not has_cliche and 5 <= h_words <= 18:
@@ -769,7 +758,6 @@ def evaluate_brief_markdown(
 
     spec_score = sum(item_spec_scores) / len(item_spec_scores) if item_spec_scores else 0.0
 
-    # Document-level structure & repetitive boilerplate checks
     if not re.search(r"^#\s+", markdown, flags=re.M):
         slop_flags.append("missing_h1")
         spec_score -= 5.0
@@ -927,7 +915,6 @@ def evaluate_pipeline_candidates(
     recall_score = (100.0 * earned_weight / total_weight) if total_weight > 0 else 100.0
     collector_recall = (100.0 * collected_weight / total_weight) if total_weight > 0 else 100.0
 
-    # Signal-to-noise & deduplication
     snr_score = 100.0
     fluff_items: list[str] = []
     duplicate_items: list[str] = []
@@ -973,7 +960,6 @@ def evaluate_pipeline_candidates(
         snr_score -= 10.0
     snr_score = max(0.0, min(100.0, snr_score))
 
-    # Candidate specificity & metadata richness
     spec_scores: list[float] = []
     stub_summaries = 0
     unqualified_count = 0
